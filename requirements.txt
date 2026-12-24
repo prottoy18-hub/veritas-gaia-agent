@@ -1,0 +1,12 @@
+gradio>=5.0.0
+requests>=2.31.0
+pandas>=2.2.0
+openpyxl>=3.1.2
+pypdf>=4.2.0
+beautifulsoup4>=4.12.3
+python-dotenv>=1.0.1
+smolagents[litellm,toolkit]>=1.13.0
+google-genai>=1.0.0
+duckduckgo-search>=7.0.0
+markdownify>=0.14.1
+youtube-transcript-api>=0.6.3

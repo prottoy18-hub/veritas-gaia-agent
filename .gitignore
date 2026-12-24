@@ -1,0 +1,28 @@
+# Secrets and local environment
+.env
+.env.*
+
+# Python virtual environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# GAIA benchmark anti-contamination & local runtime artifacts
+answers_cache.json
+task_files/
+run_log.txt
+Hugging_face_full_powershell.md
+
+# Raw unorganized local certificate folder (clean copies live in assets/certificates/)
+Certifications_Higgin_face/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
